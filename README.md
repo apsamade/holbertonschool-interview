@@ -23,6 +23,10 @@ technical interviews. Each folder is one project with its own README.
 | [find_the_loop](find_the_loop) | C | Linked lists, start of a cycle |
 | [heap_sort](heap_sort) | C | Sorting, heaps, complexity |
 | [nqueens](nqueens) | Python | Backtracking |
+| [palindrome_integer](palindrome_integer) | C | Math, digits without overflow |
+| [sorted_array_to_avl](sorted_array_to_avl) | C | AVL trees, divide and conquer |
+| [advanced_binary_search](advanced_binary_search) | C | Recursive binary search, first occurrence |
+| [merge_sort](merge_sort) | C | Sorting, divide and conquer, complexity |
 
 ## Author
 
