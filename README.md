@@ -18,6 +18,11 @@ technical interviews. Each folder is one project with its own README.
 | [menger](menger) | C | Fractals, base 3 |
 | [rain](rain) | Python | Arrays, two pointers |
 | [rotate_2d_matrix](rotate_2d_matrix) | Python | Matrices, in-place transformation |
+| [sandpiles](sandpiles) | C | Simulation, 2D arrays |
+| [linked_list_cycle](linked_list_cycle) | C | Linked lists, Floyd's cycle detection |
+| [find_the_loop](find_the_loop) | C | Linked lists, start of a cycle |
+| [heap_sort](heap_sort) | C | Sorting, heaps, complexity |
+| [nqueens](nqueens) | Python | Backtracking |
 
 ## Author
 
