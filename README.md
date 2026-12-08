@@ -13,6 +13,11 @@ technical interviews. Each folder is one project with its own README.
 | [slide_line](slide_line) | C | Arrays, 2048 game mechanics |
 | [starwars_api](starwars_api) | JavaScript | REST API, asynchronous calls in order |
 | [infinite_multiplication](infinite_multiplication) | C | Arbitrary-precision arithmetic |
+| [minimum_operations](minimum_operations) | Python | Math, prime factorization |
+| [log_parsing](log_parsing) | Python | Stream processing, signals |
+| [menger](menger) | C | Fractals, base 3 |
+| [rain](rain) | Python | Arrays, two pointers |
+| [rotate_2d_matrix](rotate_2d_matrix) | Python | Matrices, in-place transformation |
 
 ## Author
 
