@@ -31,6 +31,7 @@ technical interviews. Each folder is one project with its own README.
 | [making_change](making_change) | Python | Dynamic programming |
 | [linear_skip](linear_skip) | C | Skip lists, `O(sqrt(n))` search |
 | [count_it](count_it) | Python | Recursion, Reddit API, pagination |
+| [heap_extract](heap_extract) | C | Max binary heap, sift down |
 
 ## Author
 
