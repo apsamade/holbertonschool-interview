@@ -26,14 +26,14 @@ Found 5 at index: 3
 
 At each step, with `mid` the middle of `[start, end]`:
 
-- `array[mid] < value`: search `[mid + 1, end]`;
-- `array[mid] > value`: search `[start, mid - 1]`;
-- `array[mid] == value`: if `mid` is the first element of the part or
-  `array[mid - 1] != value`, `mid` is the first occurrence; otherwise
-  the first occurrence is on the left, so search `[start, mid]` (keeping
-  `mid`, which is a known occurrence).
+- if `array[mid] == value` and `mid` is the first element of the part
+  or `array[mid - 1] != value`, `mid` is the first occurrence: done;
+- if the part has a single element (and it is not the value): `-1`;
+- `array[mid] >= value`: the first occurrence, if any, is in
+  `[start, mid]` (`mid` is kept: it may be the value itself);
+- `array[mid] < value`: search `[mid + 1, end]`.
 
-The search stops with `-1` when the part to search becomes empty.
+Each step strictly shrinks the part, so the recursion always ends.
 `O(log n)` steps.
 
 ## Files

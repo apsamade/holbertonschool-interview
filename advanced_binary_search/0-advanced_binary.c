@@ -32,23 +32,16 @@ static int search_first(int *array, size_t start, size_t end, int value)
 	print_subarray(array, start, end);
 	mid = start + (end - start) / 2;
 
-	if (array[mid] == value)
-	{
-		if (mid == start || array[mid - 1] != value)
-			return ((int)mid);
-		return (search_first(array, start, mid, value));
-	}
+	if (array[mid] == value && (mid == start || array[mid - 1] != value))
+		return ((int)mid);
 
-	if (array[mid] < value)
-	{
-		if (mid == end)
-			return (-1);
-		return (search_first(array, mid + 1, end, value));
-	}
-
-	if (mid == start)
+	if (start == end)
 		return (-1);
-	return (search_first(array, start, mid - 1, value));
+
+	if (array[mid] >= value)
+		return (search_first(array, start, mid, value));
+
+	return (search_first(array, mid + 1, end, value));
 }
 
 /**
