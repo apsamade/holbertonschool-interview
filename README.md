@@ -27,6 +27,10 @@ technical interviews. Each folder is one project with its own README.
 | [sorted_array_to_avl](sorted_array_to_avl) | C | AVL trees, divide and conquer |
 | [advanced_binary_search](advanced_binary_search) | C | Recursive binary search, first occurrence |
 | [merge_sort](merge_sort) | C | Sorting, divide and conquer, complexity |
+| [utf8_validation](utf8_validation) | Python | Bit manipulation, encodings |
+| [making_change](making_change) | Python | Dynamic programming |
+| [linear_skip](linear_skip) | C | Skip lists, `O(sqrt(n))` search |
+| [count_it](count_it) | Python | Recursion, Reddit API, pagination |
 
 ## Author
 
